@@ -35,7 +35,7 @@ const HeroSection = () => {
                         </Card>
                          <div className="flex flex-col gap-4 min-[400px]:flex-row">
                             <Button size="lg" className="w-full min-[400px]:w-auto text-lg h-12 bg-green-600 hover:bg-green-700" asChild>
-                                <Link href="https://rzp.io/rzp/apnacollege-delta7">Enroll Now</Link>
+                                <Link href="https://rzp.io/rzp/apnacollege-delta7">Access Now</Link>
                             </Button>
                              <Button size="lg" variant="outline" className="w-full min-[400px]:w-auto text-lg h-12" asChild>
                                 <Link href="#success-stories">See Reviews</Link>

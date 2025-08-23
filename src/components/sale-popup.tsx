@@ -45,7 +45,7 @@ const SalePopup = () => {
            <Button variant="outline" onClick={() => setIsOpen(false)}>Close</Button>
           <AlertDialogAction asChild>
             <Link href="https://rzp.io/rzp/apnacollege-delta7">
-              <Button>Enroll Now</Button>
+              <Button>Access Now</Button>
             </Link>
           </AlertDialogAction>
         </AlertDialogFooter>

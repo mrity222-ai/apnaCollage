@@ -34,7 +34,7 @@ const FinalCta = () => {
                         ))}
                     </div>
                     <Button size="lg" className="h-14 text-lg px-10 bg-green-600 hover:bg-green-700" asChild>
-                       <Link href="https://rzp.io/rzp/apnacollege-delta7">Yes, I Want to Enroll Now for ₹199</Link>
+                       <Link href="https://rzp.io/rzp/apnacollege-delta7">Yes, I Want to Access  Now for ₹199</Link>
                     </Button>
                     <div className="mt-4 flex items-center justify-center gap-2">
                         <ShieldCheck className="h-4 w-4 text-muted-foreground" />

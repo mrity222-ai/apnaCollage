@@ -41,14 +41,14 @@ const Navbar = () => {
                             </Link>
                         ))}
                         <Button asChild className="bg-green-600 hover:bg-green-700">
-                            <Link href="https://rzp.io/rzp/apnacollege-delta7">Enroll Now</Link>
+                            <Link href="https://rzp.io/rzp/apnacollege-delta7">Access Now</Link>
                         </Button>
                     </nav>
 
                     {/* Mobile Navigation */}
                     <div className="md:hidden flex items-center gap-2">
                          <Button asChild className="bg-green-600 hover:bg-green-700">
-                            <Link href="https://rzp.io/rzp/apnacollege-delta7">Enroll Now</Link>
+                            <Link href="https://rzp.io/rzp/apnacollege-delta7">Access Now </Link>
                         </Button>
                         <Sheet open={isMenuOpen} onOpenChange={setIsMenuOpen}>
                             <SheetTrigger asChild>
