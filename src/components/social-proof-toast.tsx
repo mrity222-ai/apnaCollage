@@ -5,12 +5,12 @@ import { useEffect, useRef } from 'react';
 import { useToast } from '@/hooks/use-toast';
 
 const messages = [
-  "🔥 Rahul from Delhi just enrolled at ₹399!",
-  "🔥 Priya from Mumbai grabbed the offer for only ₹399!",
-  "🔥 Aman joined the Delta 7.0 course at ₹399!",
-  "🔥 Sneha just bought the course for ₹399!",
-  "🔥 Arjun from Bangalore enrolled today at ₹399!",
-  "🔥 Neha secured her seat in Delta 7.0 for ₹399!",
+  "🔥 Rahul from Delhi just enrolled at ₹199!",
+  "🔥 Priya from Mumbai grabbed the offer for only ₹199!",
+  "🔥 Aman joined the Delta 7.0 course at ₹199!",
+  "🔥 Sneha just bought the course for ₹199!",
+  "🔥 Arjun from Bangalore enrolled today at ₹199!",
+  "🔥 Neha secured her seat in Delta 7.0 for ₹199!",
   "🔥 Rohan from Pune just enrolled at ₹399!",
   "🔥 Simran joined the MERN journey for ₹399!",
   "🔥 Kunal just grabbed the 96% OFF deal at ₹399!",
@@ -20,7 +20,7 @@ const messages = [
   "🔥 Suresh just enrolled successfully at ₹399!",
   "🔥 Tanya from Jaipur joined the program for ₹399!",
   "🔥 Deepak grabbed his seat today at ₹399!",
-  "🔥 Kavya just enrolled in Delta 7.0 for ₹399!",
+  "🔥 Kavya just enrolled in Delta 7.0 for ₹199!",
   "🔥 Mohit from Noida joined the batch at ₹399!",
   "🔥 Pooja secured her enrollment now for ₹399!",
   "🔥 Aditya just bought the MERN course at ₹399!",

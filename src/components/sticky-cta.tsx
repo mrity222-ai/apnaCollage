@@ -33,7 +33,7 @@ const StickyCta = () => {
       )}>
         <div className="container mx-auto flex items-center justify-between gap-4">
           <div className='flex-shrink-0'>
-            <p className="font-bold text-lg">₹399 <span className="line-through text-muted-foreground text-sm">₹6250</span></p>
+            <p className="font-bold text-lg">₹199 <span className="line-through text-muted-foreground text-sm">₹6250</span></p>
             <p className="text-sm text-destructive">96% OFF</p>
           </div>
            <CountdownTimer className='hidden sm:flex text-xs h-9' />
@@ -53,7 +53,7 @@ const StickyCta = () => {
             <CountdownTimer />
             <Button size="lg" asChild className="h-14 text-lg rounded-full px-8 shadow-2xl animate-pulse focus:animate-none hover:animate-none ring-2 ring-primary/50 ring-offset-4 ring-offset-background bg-green-600 hover:bg-green-700">
                 <Link href="https://rzp.io/rzp/apnacollege-delta7">
-                    Enroll Now — ₹399
+                    Enroll Now — ₹199
                 </Link>
             </Button>
        </div>

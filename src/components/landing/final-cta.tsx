@@ -17,7 +17,7 @@ const FinalCta = () => {
             <div className="container px-4 md:px-6">
                 <div className="mx-auto max-w-4xl text-center bg-background p-8 rounded-2xl border border-primary/20 shadow-2xl">
                     <div className="mb-4 inline-block rounded-lg bg-primary px-3 py-1 text-sm text-primary-foreground">
-                       Price drops to ₹399 from ₹6250
+                       Price drops to ₹199 from ₹6250
                     </div>
                     <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl font-headline">
                         Don't Miss Out on This Opportunity
@@ -34,7 +34,7 @@ const FinalCta = () => {
                         ))}
                     </div>
                     <Button size="lg" className="h-14 text-lg px-10 bg-green-600 hover:bg-green-700" asChild>
-                       <Link href="https://rzp.io/rzp/apnacollege-delta7">Yes, I Want to Enroll Now for ₹399</Link>
+                       <Link href="https://rzp.io/rzp/apnacollege-delta7">Yes, I Want to Enroll Now for ₹199</Link>
                     </Button>
                     <div className="mt-4 flex items-center justify-center gap-2">
                         <ShieldCheck className="h-4 w-4 text-muted-foreground" />

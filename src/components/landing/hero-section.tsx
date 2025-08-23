@@ -24,7 +24,7 @@ const HeroSection = () => {
                                 <div>
                                     <p className="text-lg font-semibold">Limited Time Offer</p>
                                     <div className="flex items-baseline gap-2">
-                                        <span className="text-4xl font-bold text-primary">₹399</span>
+                                        <span className="text-4xl font-bold text-primary">₹199</span>
                                         <span className="text-xl font-medium text-muted-foreground line-through">₹6250</span>
                                         <Badge className="text-base bg-destructive">96% OFF</Badge>
                                     </div>
